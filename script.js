@@ -112,4 +112,50 @@ document.addEventListener("DOMContentLoaded", function () {
       video.currentTime = 0;
     });
   });
+
+  document.querySelectorAll('.project-card').forEach(card => {
+    const video = card.querySelector('.project-video');
+    if (!video) return;
+
+    let timer = null;
+    let isPlaying = false;
+
+    function startVideo() {
+      if (isPlaying) return;
+
+      video.currentTime = 0;
+      video.play().catch(() => { });
+      card.classList.add('video-active');
+      isPlaying = true;
+    }
+
+    function stopVideo() {
+      if (!isPlaying) return;
+
+      video.pause();
+      video.currentTime = 0;
+      card.classList.remove('video-active');
+      isPlaying = false;
+    }
+
+    // 📱 когда палец касается
+    card.addEventListener('touchstart', () => {
+      timer = setTimeout(startVideo, 1800); // 1.8 сек
+    });
+
+    // 📱 если пользователь начал скроллить / отпустил
+    card.addEventListener('touchmove', () => {
+      clearTimeout(timer);
+      stopVideo();
+    });
+
+    card.addEventListener('touchend', () => {
+      clearTimeout(timer);
+    });
+
+    card.addEventListener('touchcancel', () => {
+      clearTimeout(timer);
+      stopVideo();
+    });
+  });
 });
