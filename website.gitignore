@@ -1,0 +1,126 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings (локальные настройки)
+.vscode/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Node (если вдруг добавишь позже)
+node_modules/
+
+# Environment files
+.env
+
+# Cache
+.cache/
+dist/
+build/
+
+# Live Server temp
+.history/
+
+# System files
+desktop.ini
+
+# =========================
+
+# Images (heavy renders)
+
+# =========================
+
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.psd
+*.exr
+*.hdr
+
+# =========================
+
+# Thumbnails (если нужны)
+
+# Удали строку если хочешь хранить превью
+
+# =========================
+
+thumbs/
+preview/
+
+# =========================
+
+# OS junk
+
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# Editor files
+
+# =========================
+
+.vscode/
+.idea/
+*.code-workspace
+
+# =========================
+
+# Temporary files
+
+# =========================
+
+*.tmp
+*.temp
+*.log
+
+# =========================
+
+# Backup files
+
+# =========================
+
+*.bak
+*.old
+*.backup
+
+# =========================
+
+# Node (если используешь)
+
+# =========================
+
+node_modules/
+dist/
+build/
+
+# =========================
+
+# Cache
+
+# =========================
+
+.cache/
+.sass-cache/
+
+# =========================
+
+# 3D / render files
+
+# =========================
+
+*.max
+*.blend
+*.fbx
+*.obj
+*.c4d
